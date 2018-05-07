@@ -1,5 +1,4 @@
-**VISION**
-<br>
+### VISION
 When you are close to a food court, wouldn’t it be nice if you could order from you phone without downloading any application? You would be notified when your prepaid order is ready and forget about waiting in the line. The menu items with images, description and price would be available in a standard app used by most of the fast food restaurants. The word “fast” will be even “faster”. Hey!  can we coin this new phrase? : “Faster Food”. Even when waiting time is not the issue, the ordering system would still serve an important function which is to help remove the confusion about options, combos, special offers, and food item descriptions for new customers. A confused, undecided customer makes a line slower.
 <br><br>
 Availability of the web based application would be shown through Wi-Fi presence and local advertising.
