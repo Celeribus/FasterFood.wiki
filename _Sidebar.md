@@ -2,6 +2,6 @@
    <ul>
       <li><a href="https://github.com/Celeribus/FasterFood/wiki">Home</a></li>
       <li><a href="https://github.com/Celeribus/FasterFood/wiki/Business-Case">Business Case</a></li>
-      <li>Architecture</li>
+      <li><a href="https://github.com/Celeribus/FasterFood/wiki/Architecture">Architecture</a></li>
   </ul>
 </nav>
