@@ -3,6 +3,9 @@ When you are close to a food court, wouldn’t it be nice if you could order fro
 <br><br>
 Availability of the web based application would be shown through Wi-Fi presence and local advertising.<br><br>
 <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/Wi-Fi Presence2.png" usemap="wifimap"></img>
+      <map name="wifimap">
+         <area shape="rect" coords="12,166,242,190" href="main.htm">
+      </map>
 <br><br>
 Most fast food restaurants cannot afford development and maintenance of such a system on their own. This is our niche market. Restaurants adopting the system may gain a significant advantage during rush hours. Customers still using the waiting line would take notice and will likely be motivated to start taking advantage also.
 
