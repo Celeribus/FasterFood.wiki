@@ -16,3 +16,6 @@ There will be multiple scope definitions for this project as it will include obj
 <li>Reduced cost to the business owner by sharing development costs with multiple players in the fast food industry.</li>
 <li>Reduced risk to the business owner (no hiring needed for implementation).</li>
 </ul>
+<h1>Application Development Scope [Scope Status: Open]</h1>
+<p>This project is aimed at building an application to allow fast food customers to place orders using a web based mobile application. Project management activities will include the procurement and coordination of work from IT professionals, students, professors and possibly other resources from academia and the private sector. 
+</p>
