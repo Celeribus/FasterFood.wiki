@@ -2,3 +2,4 @@ The following startup business model focuses on the generation of value expected
 
 The image below shows proposed interaction and general value derivation from the project.
 
+![](https://github.com/Celeribus/FasterFood/blob/master/docs/img/BusinessModel.png)
