@@ -7,17 +7,20 @@ Although this approach may carry risks, the assumption is that, in terms of effi
 <h2>Project Scope Definitions</h2>
 There will be multiple scope definitions for this project as it will include objectives beyond development of the software product. It will include the strategy toward a business startup that will stem from the generation of value through at least the following:
 <ul>
-<li>Development of a commercially attractive software product</li>
-<li>Creation of a goal-focused network of IT professionals and resources from academia</li>
-<li>Opportunity to be competitive because of:</li>
-<ul>
-</u>
-<li>Reduced costs through elimination of middlemen between technology resources and the commercial consumer.</li>
-<li>Reduced cost to the business owner by sharing development costs with multiple players in the fast food industry.</li>
-<li>Reduced risk to the business owner (no hiring needed for implementation).</li>
+   <li>Development of a commercially attractive software product</li>
+   <li>Creation of a goal-focused network of IT professionals and resources from academia</li>
+   <li>Opportunity to be competitive because of:</li>
+   <ul>
+      <li>Reduced costs through elimination of middlemen between technology resources and the commercial consumer.</li>
+      <li>Reduced cost to the business owner by sharing development costs with multiple players in the fast food industry. 
+      </li>
+      <li>Reduced risk to the business owner (no hiring needed for implementation).</li>
+   </ul>
 </ul>
 <h3>Application Development Scope [Scope Status: Open] <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/unlocked.png" height="30" width="32"></h3>
 This project is aimed at building an application to allow fast food customers to place orders using a web based mobile application. Project management activities will include the procurement and coordination of work from IT professionals, students, professors and possibly other resources from academia and the private sector.
 <h3>Resource Procurement Scope [Scope Status: Open] <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/unlocked.png" height="30" width="32"></h3>
 The resources to be used to complete this project will follow the guidelines provided in the
 <a href="https://github.com/Celeribus/FasterFood/wiki/Business-Model">Business Model</a>.
+<h2>Development Strategy Overview</h2>
+A hierarchical list of development tasks will be initiated. Priority will be given to the application’s front end to promote ideas, sponsorship, coding contributions and to give all stakeholders a global view of the project. Although architecture is to be documented in the GitHub wiki, a separate web-driven version using the objects being created will drive development and constitute the formal architecture documentation.
