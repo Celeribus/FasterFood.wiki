@@ -17,5 +17,6 @@ There will be multiple scope definitions for this project as it will include obj
 <li>Reduced risk to the business owner (no hiring needed for implementation).</li>
 </ul>
 <h3>Application Development Scope [Scope Status: Open] <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/unlocked.png" height="30" width="32"></h3>
-<p>This project is aimed at building an application to allow fast food customers to place orders using a web based mobile application. Project management activities will include the procurement and coordination of work from IT professionals, students, professors and possibly other resources from academia and the private sector. 
-</p>
+This project is aimed at building an application to allow fast food customers to place orders using a web based mobile application. Project management activities will include the procurement and coordination of work from IT professionals, students, professors and possibly other resources from academia and the private sector.
+<h3>Resource Procurement Scope [Scope Status: Open] <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/unlocked.png" height="30" width="32"></h3>
+The resources to be used to complete this project will follow the guidelines provided in the Business Model.
