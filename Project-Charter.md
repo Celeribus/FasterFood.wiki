@@ -29,5 +29,9 @@ A hierarchical list of development tasks will be initiated. Priority will be giv
    <li>Draft the main application page (Item Selection) using Angular.</li>
    <li>Generate small mock data set for items to feed the main page (no database required in this step. It is for simulation purposes only).</li>
    <li>Start data model draft.</li>
+</ol>
+<h3>B.&nbsp;&nbsp; Documentation Tasks</h3>
 <ol>
-
+   <li>Start application requirements document.</li>
+   <li>Start application workflow design.</li>
+</ol>
