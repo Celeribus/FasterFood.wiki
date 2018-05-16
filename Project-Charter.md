@@ -24,4 +24,10 @@ The resources to be used to complete this project will follow the guidelines pro
 <a href="https://github.com/Celeribus/FasterFood/wiki/Business-Model">Business Model</a>.
 <h2>III.&nbsp;&nbsp; Project Execution Strategy</h2>
 A hierarchical list of development tasks will be initiated. Priority will be given to the application’s front end to promote ideas, sponsorship, coding contributions and to give all stakeholders a global view of the project. Although architecture is to be documented in the GitHub wiki, a separate web-driven version taking advantage of the objects in the process of being created will drive development and constitute the formal architecture documentation.
-<h3>Development Tasks</hr>
+<h3>A.&nbsp;&nbsp; Development Tasks</h3>
+<ol>
+   <li>Draft the main application page (Item Selection) using Angular.</li>
+   <li>Generate small mock data set for items to feed the main page (no database required in this step. It is for simulation purposes only).</li>
+   <li>Start data model draft.</li>
+<ol>
+
