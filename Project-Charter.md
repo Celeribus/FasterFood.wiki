@@ -1,4 +1,4 @@
-<h2>From the Core Up</h2>
+<h2>Project Management Philosophy: From the Core Up</h2>
 <img align="left" src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/FromTheCoreUpSmall_v02.png">
 Most components of this project are to be produced <strong><i>From the Core UP</i></strong>. What this means is that, once the <a href="https://github.com/Celeribus/FasterFood/wiki/Business-Case">Vision</a> is fairly understood, any contributor may work on a core concept of a target project component that is identified even with too much anticipation. 
 Although this approach may carry risks, the assumption is that, in terms of efficiency, it is best suited for complex projects where the number and role of contributors is still uncertain and gives more space to parallel work than “traditional” project management paradigms.
