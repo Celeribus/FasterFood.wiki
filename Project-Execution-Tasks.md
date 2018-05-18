@@ -11,11 +11,15 @@
             <td>
             <ol>
                 <li>Draft the main application page (Item Selection) using Angular.</li>
+                   <ol>
+                      <li>Create Angular class for ordered items</li>
+                      <li>Create Angular class for menu items</li>
+                   </ol>
                 <li>Generate small mock data set for items to feed the main page (no database required in this step. It is for simulation purposes only).</li>
                 <li>Start data model draft.</li>
             </ol>
             </td>
-            <td></td>
+            <td valign="top">In Process</td>
         </tr>
 <tr>
 <td>
