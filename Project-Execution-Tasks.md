@@ -21,6 +21,8 @@
 <td>
 <h2>II.&nbsp;&nbsp; Documentation Tasks</h2>
 </td>
+<td></td>
+</tr>
 <tr>
 <td>
 <ol>
@@ -28,7 +30,6 @@
    <li>Start application workflow design.</li>
 </ol>
 </td>
-</tr>
 <td></td>
 </tr>
 </table>
