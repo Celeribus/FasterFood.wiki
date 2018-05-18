@@ -20,11 +20,15 @@
 <tr>
 <td>
 <h2>II.&nbsp;&nbsp; Documentation Tasks</h2>
+</td>
+<tr>
+<td>
 <ol>
    <li>Start application requirements document.</li>
    <li>Start application workflow design.</li>
 </ol>
 </td>
+</tr>
 <td></td>
 </tr>
 </table>
