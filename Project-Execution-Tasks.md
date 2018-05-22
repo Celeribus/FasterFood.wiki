@@ -9,7 +9,7 @@
         </tr>
         <tr>
             <td colspan="2">
-                <table width="100%">
+                <table width="100%" border="0">
                     <tr>
                         <td width="75%" valign="top">
                             &nbsp;&nbsp;(1) Draft the main application page (Item Selection) using Angular.
@@ -45,7 +45,7 @@
         </tr>
         <tr>
             <td colspan="2">
-                <table width="100%">
+                <table width="100%" border="0">
                     <tr>
                         <td width="75%" valign="top">
                             &nbsp;&nbsp;(1) Start application requirements document.
