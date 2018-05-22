@@ -18,10 +18,12 @@
                     <tr>
                     <tr>
                         <td>&nbsp;&nbsp;(2) Create Angular class for ordered items</td>
+                        <td valign="top">In Process</td>
                     </tr>
                     <tr>
                         <td>
                             &nbsp;&nbsp;(3) Create Angular class for menu items
+                           <td valign="top">In Process</td>
                         </td>
                     </tr>
                     <tr>
