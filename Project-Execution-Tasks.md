@@ -1,4 +1,4 @@
-<table cellpadding="0">
+<table cellpadding="0" cellspacing="0">
         <tr>
             <td width="75%">
                 <h2>I.&nbsp;&nbsp; Development Tasks</h2>
