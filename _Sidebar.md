@@ -6,5 +6,6 @@
       <li><a href="https://github.com/Celeribus/FasterFood/wiki/Project Charter">Project Charter</a></li>
       <li><a href="https://github.com/Celeribus/FasterFood/wiki/Project-Execution-Tasks">Project Execution Tasks</a></li>
       <li><a href="https://github.com/Celeribus/FasterFood/wiki/Architecture">Architecture</a></li>
+      <li><a href="https://github.com/Celeribus/FasterFood/wiki/Project%20Status%20and%20News">Project Status and News</a></li>
   </ul>
 </nav>
