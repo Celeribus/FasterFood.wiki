@@ -50,12 +50,18 @@
                 <table width="100%" border="0">
                     <tr>
                         <td width="75%" valign="top">
-                            &nbsp;&nbsp;(1) Start application requirements document.
+                            &nbsp;&nbsp;(1) Build Mission Statement.
                         </td>
                         <td width="25%" valign="top">Not Started</td>
                     <tr>
                     <tr>
-                        <td>&nbsp;&nbsp;(2) Start application workflow design.</td>
+                        <td width="75%" valign="top">
+                            &nbsp;&nbsp;(2) Start application requirements document.
+                        </td>
+                        <td width="25%" valign="top">Not Started</td>
+                    <tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;(3) Start application workflow design.</td>
                     </tr>
                 </table>
             </td>
