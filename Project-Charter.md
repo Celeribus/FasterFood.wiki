@@ -24,3 +24,6 @@ The resources to be used to complete this project will follow the guidelines pro
 <a href="https://github.com/Celeribus/FasterFood/wiki/Business-Model">Business Model</a>.
 <h2>III.&nbsp;&nbsp; Project Execution Strategy</h2>
 A hierarchical list of project execution tasks will be initiated (Refer to <a href="https://github.com/Celeribus/FasterFood/wiki/Project-Execution-Tasks">Project Execution Tasks</a>). Priority will be given to the application’s front end to promote ideas, sponsorship, coding contributions and to give all stakeholders a global view of the project. Although architecture is to be documented in the GitHub wiki, a separate web-driven version taking advantage of the objects in the process of being created will drive development and constitute the formal architecture documentation.
+<h2>IV.&nbsp;&nbsp; Objectives</h2>
+<h3>Objective 1801</h3>
+Build a minimalist working demo that could be used by fast food potential stakeholders to have a reasonable grasp of the application behavior and general workflow and promote analyst/developer creativity. The demo should include a mechanism that would allow for online entry of menu items, prices and images.
