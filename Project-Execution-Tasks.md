@@ -57,7 +57,7 @@
             <td colspan="2">
                 <table width="100%" border="0">
                     <tr>
-                        <td width="87%" valign="top">
+                        <td width="82%" valign="top">
                             &nbsp;&nbsp;(1) Build Mission Statement.
                         </td>
                         <td width="25%" valign="top">Completed</td>
