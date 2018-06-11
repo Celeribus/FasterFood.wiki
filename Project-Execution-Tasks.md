@@ -38,6 +38,10 @@
                             &nbsp;&nbsp;(5) Start data model draft.
                         </td>
                     </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;(6) Migrate current project from Angular 5 to Angular 6</td>
+                        <td>In Process</td>
+                    </tr>
                 </table>
             </td>
         </tr>
@@ -53,16 +57,16 @@
             <td colspan="2">
                 <table width="100%" border="0">
                     <tr>
-                        <td width="75%" valign="top">
+                        <td width="87%" valign="top">
                             &nbsp;&nbsp;(1) Build Mission Statement.
                         </td>
                         <td width="25%" valign="top">Completed</td>
                     <tr>
                     <tr>
-                        <td width="75%" valign="top">
+                        <td valign="top">
                             &nbsp;&nbsp;(2) Start application requirements document.
                         </td>
-                        <td width="25%" valign="top">Not Started</td>
+                        <td valign="top">Not Started</td>
                     <tr>
                     <tr>
                         <td>&nbsp;&nbsp;(3) Start application workflow design.</td>
