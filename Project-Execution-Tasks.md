@@ -31,6 +31,7 @@
                     </tr>
                     <tr>
                         <td>&nbsp;&nbsp;(4) Generate small mock data set for items to feed the main page (no database required in this step. It is for simulation purposes only).</td>
+                    <td valign="top">Completed</td>
                     </tr>
                     <tr>
                         <td>
