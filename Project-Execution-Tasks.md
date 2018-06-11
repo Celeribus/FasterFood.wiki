@@ -26,7 +26,7 @@
                     <tr>
                         <td>
                             &nbsp;&nbsp;(3) Create Angular class for menu items
-                           <td valign="top">In Process</td>
+                           <td valign="top">Completed</td>
                         </td>
                     </tr>
                     <tr>
