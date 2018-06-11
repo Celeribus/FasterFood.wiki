@@ -55,7 +55,7 @@
                         <td width="75%" valign="top">
                             &nbsp;&nbsp;(1) Build Mission Statement.
                         </td>
-                        <td width="25%" valign="top">Not Started</td>
+                        <td width="25%" valign="top">Completed</td>
                     <tr>
                     <tr>
                         <td width="75%" valign="top">
