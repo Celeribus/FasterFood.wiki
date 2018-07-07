@@ -40,7 +40,7 @@
                     </tr>
                     <tr>
                         <td>&nbsp;&nbsp;(6) Migrate current project from Angular 5 to Angular 6</td>
-                        <td>In Process</td>
+                        <td>Completed</td>
                     </tr>
                 </table>
             </td>
