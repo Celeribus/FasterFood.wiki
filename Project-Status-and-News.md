@@ -6,7 +6,7 @@ Yes, it does very little, but at least shows where we are headed. It reflects th
 <h2>News - Jun 25, 2018</h2>
 We have spent some time organizing the routing configuration in order to have the application dashboard and the corresponding features accessible from any of the views by just clicking the upper right button and overlaying it just partially over the view that the customer was using. Please play the included mobile video using the link below to have an idea. Remember that since this is a mobile web app, it works well on either Android or iPhone.
 <br><br>
-<a href="https://youtu.be/mtsjlpCHopk">Faster Food video sample</a>
+<a href="https://youtu.be/Pyna7D9ML04">Faster Food video sample</a>
 
 <h2>News - May 29, 2018</h2>
 This project is making progress in the coding side. Priority is being given to the general layout of the ordering window. Below is an actual screenshot of an iPhone 8 making access to the Angular application that is being served from a laptop.
