@@ -14,3 +14,12 @@ This project is making progress in the coding side. Priority is being given to t
 <img src="https://github.com/Celeribus/FasterFood/blob/master/docs/img/LayoutImg01.png">
 <p>Data is temporarily being provided as a list of hardcoded values by Angular. This will later be replaced by the database data source. The images and pricing data are to be provided and under the control of each restaurant owner or manager. Buttons to add or remove items from the customer order were already added.</p>
 
+<h2>News - Jul 06, 2018: First development version Published!</h2>
+A development “bare bones” version of the actual application was published on GitHub yesterday (CONNECT WITH MOBILE ONLY !!!): <a href="https://celeribus.github.io/FasterFood">https://celeribus.github.io/FasterFood</a>
+
+Yes, it does very little, but at least shows where we are headed. It reflects the latest design activities on which we have been involved (state management). What happens with the customer menu selections if the browser refreshes or if the mobile phone becomes briefly disconnected? We have managed to preserve customer selections in those cases. At least to some extent, the customer may even make selections while offline and the server becomes updated with session storage data when the connection is recovered.
+
+<h2>News - Sep 30, 2018: Order Data Structure Refined</h2>
+
+Significant changes have taken place in the data structure that holds the order to be submitted by the customers in order to allow any given menu item to be added multiple times by just clicking the [Add] button as many times as needed. No need to go into the detail view unless special options are to be selected for the duplicate items (multiple units of the same item). The detail view is accessed by clicking on the item image. For menu items that provide options, multiple instances will appear in the detail view. This behavior is still being refined.
+
