@@ -1,3 +1,7 @@
+<h2>News - Dec 07, 2018: Back-end Coding started</h2>
+
+We have initiated the back-end portion for this project in the form of a RESTful web service. The service is already capable of accepting JSON-formatted customer orders.
+
 <h2>News - Sep 30, 2018: Order Data Structure Refined</h2>
 
 Significant changes have taken place in the data structure that holds the order to be submitted by the customers in order to allow any given menu item to be added multiple times by just clicking the [Add] button as many times as needed. No need to go into the detail view unless special options are to be selected for the duplicate items (multiple units of the same item). The detail view is accessed by clicking on the item image. For menu items that provide options, multiple instances will appear in the detail view. This behavior is still being refined.
